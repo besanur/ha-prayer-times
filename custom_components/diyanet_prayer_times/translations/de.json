@@ -1,0 +1,96 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Land",
+        "description": "Wähle das Land. Stadt und Bezirk folgen in den nächsten Schritten. Für weitere Städte die Integration einfach erneut hinzufügen.",
+        "data": {
+          "country": "Land"
+        }
+      },
+      "city": {
+        "title": "Stadt",
+        "data": {
+          "city": "Stadt / Bundesland"
+        }
+      },
+      "district": {
+        "title": "Bezirk",
+        "data": {
+          "district": "Bezirk"
+        }
+      },
+      "manual": {
+        "title": "Regions-ID",
+        "description": "Öffne namazvakitleri.diyanet.gov.tr, wähle deinen Ort und kopiere die Zahl aus der Adresszeile. Bei .../tr-TR/9541/istanbul-icin-namaz-vakti ist die ID 9541.",
+        "data": {
+          "region_id": "Regions-ID",
+          "region_name": "Name (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_region": "Für diese Regions-ID wurden keine Gebetszeiten gefunden."
+    },
+    "abort": {
+      "already_configured": "Diese Stadt ist bereits eingerichtet.",
+      "cannot_connect": "Die Ortsliste konnte nicht geladen werden."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen",
+        "data": {
+          "time_zone": "Zeitzone der Stadt"
+        },
+        "data_description": {
+          "time_zone": "Die Quelle liefert Ortszeiten der Stadt. Nur ändern, wenn die Stadt in einer anderen Zeitzone als Home Assistant liegt, z. B. Europe/Istanbul."
+        }
+      }
+    },
+    "error": {
+      "invalid_time_zone": "Unbekannte Zeitzone."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "fajr": {
+        "name": "Imsak"
+      },
+      "sun": {
+        "name": "Sonnenaufgang"
+      },
+      "dhuhr": {
+        "name": "Öğle (Mittag)"
+      },
+      "asr": {
+        "name": "İkindi (Nachmittag)"
+      },
+      "maghrib": {
+        "name": "Akşam (Abend)"
+      },
+      "isha": {
+        "name": "Yatsı (Nacht)"
+      },
+      "next_prayer": {
+        "name": "Nächstes Gebet",
+        "state_attributes": {
+          "prayer": {
+            "name": "Gebet",
+            "state": {
+              "fajr": "Imsak",
+              "dhuhr": "Öğle (Mittag)",
+              "asr": "İkindi (Nachmittag)",
+              "maghrib": "Akşam (Abend)",
+              "isha": "Yatsı (Nacht)"
+            }
+          }
+        }
+      },
+      "hijri_date": {
+        "name": "Hidschri-Datum"
+      }
+    }
+  }
+}

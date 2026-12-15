@@ -1,0 +1,12 @@
+{
+  "domain": "diyanet_prayer_times",
+  "name": "Diyanet Prayer Times",
+  "codeowners": ["@besanur"],
+  "config_flow": true,
+  "documentation": "https://github.com/besanur/ha-prayer-times",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/besanur/ha-prayer-times/issues",
+  "requirements": [],
+  "version": "2.0.0"
+}

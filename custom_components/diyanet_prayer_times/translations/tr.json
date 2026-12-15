@@ -1,0 +1,96 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ülke",
+        "description": "Ülkeyi seç. Şehir ve ilçe sonraki adımlarda gelir. Başka şehirler için entegrasyonu tekrar ekle.",
+        "data": {
+          "country": "Ülke"
+        }
+      },
+      "city": {
+        "title": "Şehir",
+        "data": {
+          "city": "Şehir / eyalet"
+        }
+      },
+      "district": {
+        "title": "İlçe",
+        "data": {
+          "district": "İlçe"
+        }
+      },
+      "manual": {
+        "title": "Bölge numarası",
+        "description": "namazvakitleri.diyanet.gov.tr adresini aç, konumunu seç ve adres çubuğundaki numarayı kopyala. .../tr-TR/9541/istanbul-icin-namaz-vakti için numara 9541'dir.",
+        "data": {
+          "region_id": "Bölge numarası",
+          "region_name": "Ad (isteğe bağlı)"
+        }
+      }
+    },
+    "error": {
+      "invalid_region": "Bu bölge numarası için namaz vakti bulunamadı."
+    },
+    "abort": {
+      "already_configured": "Bu şehir zaten ekli.",
+      "cannot_connect": "Konum listesi yüklenemedi."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Seçenekler",
+        "data": {
+          "time_zone": "Şehrin saat dilimi"
+        },
+        "data_description": {
+          "time_zone": "Kaynak şehrin yerel saatlerini verir. Yalnızca şehir Home Assistant'tan farklı bir saat dilimindeyse değiştir, ör. Europe/Istanbul."
+        }
+      }
+    },
+    "error": {
+      "invalid_time_zone": "Bilinmeyen saat dilimi."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "fajr": {
+        "name": "İmsak"
+      },
+      "sun": {
+        "name": "Güneş"
+      },
+      "dhuhr": {
+        "name": "Öğle"
+      },
+      "asr": {
+        "name": "İkindi"
+      },
+      "maghrib": {
+        "name": "Akşam"
+      },
+      "isha": {
+        "name": "Yatsı"
+      },
+      "next_prayer": {
+        "name": "Sonraki vakit",
+        "state_attributes": {
+          "prayer": {
+            "name": "Vakit",
+            "state": {
+              "fajr": "İmsak",
+              "dhuhr": "Öğle",
+              "asr": "İkindi",
+              "maghrib": "Akşam",
+              "isha": "Yatsı"
+            }
+          }
+        }
+      },
+      "hijri_date": {
+        "name": "Hicri tarih"
+      }
+    }
+  }
+}

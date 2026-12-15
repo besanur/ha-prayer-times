@@ -1,0 +1,96 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Country",
+        "description": "Pick the country. City and district follow in the next steps. Add the integration again for more cities.",
+        "data": {
+          "country": "Country"
+        }
+      },
+      "city": {
+        "title": "City",
+        "data": {
+          "city": "City / state"
+        }
+      },
+      "district": {
+        "title": "District",
+        "data": {
+          "district": "District"
+        }
+      },
+      "manual": {
+        "title": "Region ID",
+        "description": "Open namazvakitleri.diyanet.gov.tr, choose your location and copy the number from the address bar. For .../tr-TR/9541/istanbul-icin-namaz-vakti the ID is 9541.",
+        "data": {
+          "region_id": "Region ID",
+          "region_name": "Name (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_region": "No prayer times found for this region ID."
+    },
+    "abort": {
+      "already_configured": "This city is already configured.",
+      "cannot_connect": "Could not load the location list."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "time_zone": "Time zone of the city"
+        },
+        "data_description": {
+          "time_zone": "The source gives local times of the city. Change this only for a city outside your Home Assistant time zone, e.g. Europe/Istanbul."
+        }
+      }
+    },
+    "error": {
+      "invalid_time_zone": "Unknown time zone."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "fajr": {
+        "name": "Fajr"
+      },
+      "sun": {
+        "name": "Sunrise"
+      },
+      "dhuhr": {
+        "name": "Dhuhr"
+      },
+      "asr": {
+        "name": "Asr"
+      },
+      "maghrib": {
+        "name": "Maghrib"
+      },
+      "isha": {
+        "name": "Isha"
+      },
+      "next_prayer": {
+        "name": "Next prayer",
+        "state_attributes": {
+          "prayer": {
+            "name": "Prayer",
+            "state": {
+              "fajr": "Fajr",
+              "dhuhr": "Dhuhr",
+              "asr": "Asr",
+              "maghrib": "Maghrib",
+              "isha": "Isha"
+            }
+          }
+        }
+      },
+      "hijri_date": {
+        "name": "Hijri date"
+      }
+    }
+  }
+}
